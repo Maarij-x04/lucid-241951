@@ -1,0 +1,100 @@
+{
+  "title": "Lucid | Operations & Observability",
+  "uid": "lucid",
+  "schemaVersion": 39,
+  "refresh": "5s",
+  "time": { "from": "now-15m", "to": "now" },
+  "panels": [
+    {
+      "type": "timeseries",
+      "id": 1,
+      "title": "HTTP Latency p95 (seconds)",
+      "gridPos": { "x": 0, "y": 0, "w": 8, "h": 7 },
+      "datasource": { "type": "prometheus", "uid": "logic" },
+      "targets": [{ "expr": "histogram_quantile(0.95, sum by (le, instance) (rate(lucid_http_seconds_bucket[2m])))", "refId": "A" }]
+    },
+    {
+      "type": "timeseries",
+      "id": 2,
+      "title": "HTTP Error & Response Rate",
+      "gridPos": { "x": 8, "y": 0, "w": 8, "h": 7 },
+      "datasource": { "type": "prometheus", "uid": "logic" },
+      "targets": [{ "expr": "sum by (status) (rate(lucid_http_seconds_count[2m]))", "refId": "A" }]
+    },
+    {
+      "type": "timeseries",
+      "id": 3,
+      "title": "PostgreSQL Lock Wait p95 (seconds)",
+      "gridPos": { "x": 16, "y": 0, "w": 8, "h": 7 },
+      "datasource": { "type": "prometheus", "uid": "logic" },
+      "targets": [{ "expr": "histogram_quantile(0.95, sum by (le) (rate(lucid_lock_wait_seconds_bucket[2m])))", "refId": "A" }]
+    },
+    {
+      "type": "timeseries",
+      "id": 4,
+      "title": "Cache Activity (hit vs miss)",
+      "gridPos": { "x": 0, "y": 7, "w": 8, "h": 7 },
+      "datasource": { "type": "prometheus", "uid": "logic" },
+      "targets": [{ "expr": "sum by (result) (rate(lucid_cache_reads_total[2m]))", "refId": "A" }]
+    },
+    {
+      "type": "timeseries",
+      "id": 5,
+      "title": "Decisions per Second",
+      "gridPos": { "x": 8, "y": 7, "w": 8, "h": 7 },
+      "datasource": { "type": "prometheus", "uid": "logic" },
+      "targets": [{ "expr": "sum by (action) (rate(lucid_decisions_total[2m]))", "refId": "A" }]
+    },
+    {
+      "type": "timeseries",
+      "id": 6,
+      "title": "API Reachability",
+      "gridPos": { "x": 16, "y": 7, "w": 8, "h": 7 },
+      "datasource": { "type": "prometheus", "uid": "logic" },
+      "targets": [{ "expr": "up{job=\"lucid\"}", "refId": "A" }]
+    },
+    {
+      "type": "timeseries",
+      "id": 7,
+      "title": "Interpretation Lag (Unprojected Outbox Rows)",
+      "gridPos": { "x": 0, "y": 14, "w": 8, "h": 7 },
+      "datasource": { "type": "prometheus", "uid": "logic" },
+      "targets": [{ "expr": "max(lucid_interpretation_lag)", "refId": "A" }]
+    },
+    {
+      "type": "timeseries",
+      "id": 8,
+      "title": "Stalled Single-Seat Pairs",
+      "gridPos": { "x": 8, "y": 14, "w": 8, "h": 7 },
+      "datasource": { "type": "prometheus", "uid": "logic" },
+      "targets": [{ "expr": "max(lucid_stalled_pairs)", "refId": "A" }]
+    },
+    {
+      "type": "timeseries",
+      "id": 9,
+      "title": "Stream Backlog & Oldest Pending Age",
+      "gridPos": { "x": 16, "y": 14, "w": 8, "h": 7 },
+      "datasource": { "type": "prometheus", "uid": "logic" },
+      "targets": [
+        { "expr": "max(lucid_stream_backlog)", "refId": "A" },
+        { "expr": "max(lucid_stream_oldest_pending_ms)", "refId": "B" }
+      ]
+    },
+    {
+      "type": "timeseries",
+      "id": 10,
+      "title": "Active Analysis Jobs",
+      "gridPos": { "x": 0, "y": 21, "w": 12, "h": 6 },
+      "datasource": { "type": "prometheus", "uid": "logic" },
+      "targets": [{ "expr": "sum(lucid_active_analysis_jobs)", "refId": "A" }]
+    },
+    {
+      "type": "timeseries",
+      "id": 11,
+      "title": "Resident Memory (bytes)",
+      "gridPos": { "x": 12, "y": 21, "w": 12, "h": 6 },
+      "datasource": { "type": "prometheus", "uid": "logic" },
+      "targets": [{ "expr": "process_resident_memory_bytes{job=\"lucid\"}", "refId": "A" }]
+    }
+  ]
+}

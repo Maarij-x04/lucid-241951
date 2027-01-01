@@ -1,0 +1,202 @@
+{
+  "summary": {
+    "lantern": {
+      "standard": {
+        "silent": {
+          "status": "safe",
+          "pureFloor": 3,
+          "exactValue": "15/2",
+          "approxValue": 7.5,
+          "ticketTotal": "4",
+          "tightCases": [
+            "A:clear",
+            "B:clear",
+            "C:clear",
+            "D:clear"
+          ],
+          "checkerAccepted": true
+        },
+        "iris": {
+          "status": "safe",
+          "pureFloor": 9,
+          "exactValue": "9",
+          "approxValue": 9,
+          "ticketTotal": "1",
+          "tightCases": [
+            "A:clear",
+            "B:clear",
+            "C:clear",
+            "D:clear"
+          ],
+          "checkerAccepted": true
+        },
+        "echo": {
+          "status": "safe",
+          "pureFloor": 9,
+          "exactValue": "9",
+          "approxValue": 9,
+          "ticketTotal": "1",
+          "tightCases": [
+            "A:clear",
+            "B:clear",
+            "C:clear",
+            "D:clear"
+          ],
+          "checkerAccepted": true
+        }
+      },
+      "underwater": {
+        "silent": {
+          "status": "safe",
+          "pureFloor": 3,
+          "exactValue": "15/2",
+          "approxValue": 7.5,
+          "ticketTotal": "4",
+          "tightCases": [
+            "A:clear",
+            "A:lost",
+            "B:clear",
+            "B:lost",
+            "C:clear",
+            "C:lost",
+            "D:clear",
+            "D:lost"
+          ],
+          "checkerAccepted": true
+        },
+        "iris": {
+          "status": "safe",
+          "pureFloor": 3,
+          "exactValue": "15/2",
+          "approxValue": 7.5,
+          "ticketTotal": "4",
+          "tightCases": [
+            "A:lost",
+            "B:lost",
+            "C:lost",
+            "D:lost"
+          ],
+          "checkerAccepted": true
+        },
+        "echo": {
+          "status": "safe",
+          "pureFloor": 3,
+          "exactValue": "15/2",
+          "approxValue": 7.5,
+          "ticketTotal": "4",
+          "tightCases": [
+            "A:lost",
+            "B:lost",
+            "C:lost",
+            "D:lost"
+          ],
+          "checkerAccepted": true
+        }
+      }
+    },
+    "tidal": {
+      "standard": {
+        "silent": {
+          "status": "safe",
+          "pureFloor": 5,
+          "exactValue": "25/3",
+          "approxValue": 8.333333333333,
+          "ticketTotal": "9",
+          "tightCases": [
+            "K:clear",
+            "L:lost",
+            "M:clear",
+            "N:clear"
+          ],
+          "checkerAccepted": true
+        },
+        "iris": {
+          "status": "safe",
+          "pureFloor": 7,
+          "exactValue": "17/2",
+          "approxValue": 8.5,
+          "ticketTotal": "2",
+          "tightCases": [
+            "L:lost",
+            "R:lost"
+          ],
+          "checkerAccepted": true
+        },
+        "echo": {
+          "status": "safe",
+          "pureFloor": 7,
+          "exactValue": "17/2",
+          "approxValue": 8.5,
+          "ticketTotal": "2",
+          "tightCases": [
+            "L:lost",
+            "R:lost"
+          ],
+          "checkerAccepted": true
+        }
+      },
+      "underwater": {
+        "silent": {
+          "status": "safe",
+          "pureFloor": 5,
+          "exactValue": "25/3",
+          "approxValue": 8.333333333333,
+          "ticketTotal": "9",
+          "tightCases": [
+            "K:clear",
+            "K:lost",
+            "L:lost",
+            "M:clear",
+            "M:lost",
+            "N:clear",
+            "N:lost"
+          ],
+          "checkerAccepted": true
+        },
+        "iris": {
+          "status": "safe",
+          "pureFloor": 5,
+          "exactValue": "25/3",
+          "approxValue": 8.333333333333,
+          "ticketTotal": "9",
+          "tightCases": [
+            "K:clear",
+            "K:lost",
+            "M:clear",
+            "M:lost",
+            "N:lost",
+            "R:lost"
+          ],
+          "checkerAccepted": true
+        },
+        "echo": {
+          "status": "safe",
+          "pureFloor": 5,
+          "exactValue": "25/3",
+          "approxValue": 8.333333333333,
+          "ticketTotal": "9",
+          "tightCases": [
+            "K:lost",
+            "L:lost",
+            "M:clear",
+            "M:lost",
+            "N:clear",
+            "N:lost",
+            "Q:lost"
+          ],
+          "checkerAccepted": true
+        }
+      }
+    }
+  },
+  "tamperedRejection": {
+    "accepted": false,
+    "firstRejectedStatement": "Lower bound violated at A:clear: E[S]=9 < claimed 99",
+    "checks": [
+      "atlas_revision_matches",
+      "case_order_matches",
+      "ticket_totals_consistent",
+      "supported_policies_safe_and_exact"
+    ]
+  }
+}

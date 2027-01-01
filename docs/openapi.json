@@ -1,0 +1,108 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "LUCID Memory Theatre API",
+    "version": "1.0.0",
+    "description": "Distributed theatre API for CS-301L Final Examination (Fall 2026). Provides role-isolated projections, beat-independent concurrent choices, exact rational policy lotteries, bitemporal scoring corrections, OR-Set frame annotations, and fenced resumable optimisation jobs."
+  },
+  "servers": [
+    { "url": "http://127.0.0.1:8080", "description": "NGINX Edge (Docker Compose)" },
+    { "url": "http://127.0.0.1:3000", "description": "Local single-node theatre" }
+  ],
+  "components": {
+    "securitySchemes": {
+      "bearerAuth": { "type": "http", "scheme": "bearer", "bearerFormat": "JWT" }
+    }
+  },
+  "security": [{ "bearerAuth": [] }],
+  "paths": {
+    "/health": {
+      "get": { "security": [], "summary": "Liveness check with DB ping", "responses": { "200": { "description": "Healthy" } } }
+    },
+    "/ready": {
+      "get": { "security": [], "summary": "Readiness check (DB + Redis)", "responses": { "200": { "description": "Ready" } } }
+    },
+    "/metrics": {
+      "get": { "security": [], "summary": "Prometheus metrics (blocked at NGINX edge)", "responses": { "200": { "description": "Prometheus exposition format" } } }
+    },
+    "/login": {
+      "post": {
+        "security": [],
+        "summary": "Authenticate seat and receive short-lived access token + refresh token",
+        "requestBody": { "required": true, "content": { "application/json": { "schema": { "type": "object", "required": ["name", "password"], "properties": { "name": { "enum": ["keeper", "iris", "echo"] }, "password": { "type": "string" } } } } } },
+        "responses": { "201": { "description": "Token pair" }, "401": { "description": "Invalid credentials" } }
+      }
+    },
+    "/refresh": {
+      "post": { "security": [], "summary": "Rotate refresh token and issue new access token", "responses": { "201": { "description": "New token pair" }, "401": { "description": "Invalid or revoked refresh token" } } }
+    },
+    "/logout": {
+      "post": { "summary": "Revoke session token across all replicas via shared Redis", "responses": { "201": { "description": "Revoked" } } }
+    },
+    "/api/contract": {
+      "get": { "security": [], "summary": "Machine-readable projection contract per role and phase", "responses": { "200": { "description": "Contract JSON" } } }
+    },
+    "/api/atlas": {
+      "get": { "summary": "Fetch active atlas with immutable SHA-256 revision", "responses": { "200": { "description": "Atlas JSON" } } }
+    },
+    "/api/atlases": {
+      "get": { "summary": "List registered atlas revisions", "responses": { "200": { "description": "List" } } },
+      "post": { "summary": "Validate and register a new atlas (keeper only)", "responses": { "201": { "description": "Registered revision" }, "400": { "description": "Invalid atlas" }, "403": { "description": "Keeper only" } } }
+    },
+    "/api/dive/{id}": {
+      "get": { "summary": "Get role-isolated projection (optional ?at=<version> for keeper/published)", "responses": { "200": { "description": "Projected state" }, "403": { "description": "Unauthorized snapshot access" } } },
+      "post": { "summary": "Submit open/choose/publish command with idempotency key and beat-independent concurrency", "responses": { "201": { "description": "Accepted or idempotent receipt replay" }, "400": { "description": "Malformed input" }, "403": { "description": "Cross-seat or non-keeper authority error" }, "409": { "description": "Conflicting decision or stale beat" } } }
+    },
+    "/api/dive/{id}/events": {
+      "get": { "summary": "Immutable decision journal (keeper or Published only)", "responses": { "200": { "description": "Journal array" }, "403": { "description": "Forbidden" } } }
+    },
+    "/api/dive/{id}/plan": {
+      "get": { "summary": "Exact strategy space search (bounded concurrency)", "parameters": [{ "name": "channel", "in": "query", "schema": { "enum": ["silent", "iris", "echo"] } }, { "name": "underwater", "in": "query", "schema": { "type": "boolean" } }], "responses": { "200": { "description": "Search summary" }, "429": { "description": "Capacity reached" } } }
+    },
+    "/api/dive/{id}/lottery": {
+      "get": { "summary": "Exact BigInt rational Simplex shared lottery + dual certificate", "responses": { "200": { "description": "LotteryCertificate JSON" } } }
+    },
+    "/api/dive/{id}/keeper-advantage": {
+      "get": { "summary": "Keeper oracle maxima and local-knowledge violation witness", "responses": { "200": { "description": "Oracle comparison" } } }
+    },
+    "/api/dive/{id}/info-map": {
+      "post": { "summary": "Bipartite information map and minimal unsatisfiable subset", "responses": { "201": { "description": "Graph & optional subset" } } }
+    },
+    "/api/dive/{id}/check": {
+      "post": { "summary": "Evaluate a single policy against atlas/channel", "responses": { "201": { "description": "Evaluation" } } }
+    },
+    "/api/dive/{id}/mix": {
+      "post": { "summary": "Evaluate exact rational mixture of policies", "responses": { "201": { "description": "Mixture payoff & floor" } } }
+    },
+    "/api/dive/{id}/bulletins": {
+      "get": { "summary": "Contiguous completed worker projections for interpretation sequence", "responses": { "200": { "description": "Contiguous window + gaps" } } }
+    },
+    "/api/dive/{id}/corrections": {
+      "get": { "summary": "List bitemporal scoring corrections", "responses": { "200": { "description": "Corrections" } } },
+      "post": { "summary": "Append bitemporal correction [fromBeat, toBeat) (keeper only, Published dive)", "responses": { "201": { "description": "Accepted correction" }, "403": { "description": "Keeper only" } } }
+    },
+    "/api/dive/{id}/interpretations": {
+      "get": { "summary": "Reinterpret dive at archive sequence (or query single resolved beat)", "responses": { "200": { "description": "Interpretation timeline or beat provenance" } } }
+    },
+    "/api/dive/{id}/notes": {
+      "get": { "summary": "Read OR-Set CRDT merged frame annotations", "responses": { "200": { "description": "Annotations" } } },
+      "post": { "summary": "Add or remove frame annotation via OR-Set op", "responses": { "201": { "description": "Merged OR-Set state" } } }
+    },
+    "/api/dive/{id}/feed": {
+      "get": { "summary": "Authority-scoped Server-Sent Events stream with resume cursor", "responses": { "200": { "description": "text/event-stream" } } }
+    },
+    "/api/jobs": {
+      "post": { "summary": "Create pausable/resumable/cancellable optimisation job", "responses": { "201": { "description": "Job" } } }
+    },
+    "/api/jobs/{jobId}/lease": {
+      "post": { "summary": "Acquire lease with strictly increasing fencing token", "responses": { "201": { "description": "Lease granted" } } }
+    },
+    "/api/jobs/{jobId}/checkpoint": {
+      "post": { "summary": "Write checkpoint guarded by fencing token", "responses": { "201": { "description": "Accepted" }, "409": { "description": "Stale fencing token" } } }
+    },
+    "/api/jobs/{jobId}/pause": { "post": { "summary": "Pause job and invalidate active lease", "responses": { "201": { "description": "Paused" } } } },
+    "/api/jobs/{jobId}/resume": { "post": { "summary": "Resume paused job", "responses": { "201": { "description": "Running" } } } },
+    "/api/jobs/{jobId}/cancel": { "post": { "summary": "Cancel job", "responses": { "201": { "description": "Cancelled" } } } },
+    "/api/admin/reconcile": { "post": { "summary": "Rebuild missing outbox dispatches after stream loss", "responses": { "201": { "description": "Requeued count" } } } }
+  }
+}

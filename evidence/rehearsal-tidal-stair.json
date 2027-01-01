@@ -1,0 +1,442 @@
+[
+  {
+    "seq": 1,
+    "dive": "tidal-stair",
+    "version": 1,
+    "actor": "keeper",
+    "key": "f8d5b8ab-ca83-4644-8a38-20c3db78bb71",
+    "command": {
+      "key": "f8d5b8ab-ca83-4644-8a38-20c3db78bb71",
+      "version": 0,
+      "action": "open",
+      "world": "L",
+      "channel": "echo"
+    },
+    "snapshot": {
+      "phase": "Dreaming",
+      "version": 1,
+      "world": "L",
+      "channel": "echo",
+      "mode": "rehearsal",
+      "atlasRevision": "e96e62142078ad90f1b27664cb961f5e54e6f66661525c5da8f7cca7082f907d",
+      "trace": [],
+      "pending": {},
+      "draw": null
+    },
+    "receipt": {
+      "meaning": "{\"action\":\"open\",\"world\":\"L\",\"channel\":\"echo\",\"seat\":null,\"bit\":null,\"beat\":null,\"mode\":null,\"drawMode\":null,\"ticketIndex\":null,\"atlasRevision\":null}",
+      "snapshot": {
+        "phase": "Dreaming",
+        "version": 1,
+        "world": "L",
+        "channel": "echo",
+        "mode": "rehearsal",
+        "atlasRevision": "e96e62142078ad90f1b27664cb961f5e54e6f66661525c5da8f7cca7082f907d",
+        "trace": [],
+        "pending": {},
+        "draw": null
+      },
+      "at": "2027-01-01T10:09:48.243Z"
+    },
+    "at": "2027-01-01T10:09:48.243Z"
+  },
+  {
+    "seq": 2,
+    "dive": "tidal-stair",
+    "version": 2,
+    "actor": "iris",
+    "key": "00a416d6-fa6f-4fe8-8c3d-467fd3c8d706",
+    "command": {
+      "key": "00a416d6-fa6f-4fe8-8c3d-467fd3c8d706",
+      "version": 1,
+      "action": "choose",
+      "seat": "iris",
+      "bit": 0
+    },
+    "snapshot": {
+      "phase": "Dreaming",
+      "version": 2,
+      "world": "L",
+      "channel": "echo",
+      "mode": "rehearsal",
+      "atlasRevision": "e96e62142078ad90f1b27664cb961f5e54e6f66661525c5da8f7cca7082f907d",
+      "trace": [],
+      "pending": {
+        "iris": 0
+      },
+      "draw": null
+    },
+    "receipt": {
+      "meaning": "{\"action\":\"choose\",\"world\":null,\"channel\":null,\"seat\":\"iris\",\"bit\":0,\"beat\":null,\"mode\":null,\"drawMode\":null,\"ticketIndex\":null,\"atlasRevision\":null}",
+      "snapshot": {
+        "phase": "Dreaming",
+        "version": 2,
+        "world": "L",
+        "channel": "echo",
+        "mode": "rehearsal",
+        "atlasRevision": "e96e62142078ad90f1b27664cb961f5e54e6f66661525c5da8f7cca7082f907d",
+        "trace": [],
+        "pending": {
+          "iris": 0
+        },
+        "draw": null
+      },
+      "at": "2027-01-01T10:09:48.254Z"
+    },
+    "at": "2027-01-01T10:09:48.254Z"
+  },
+  {
+    "seq": 3,
+    "dive": "tidal-stair",
+    "version": 3,
+    "actor": "echo",
+    "key": "3ba968cc-c1a6-47e6-8fb9-ad5fa4c98467",
+    "command": {
+      "key": "3ba968cc-c1a6-47e6-8fb9-ad5fa4c98467",
+      "action": "choose",
+      "seat": "echo",
+      "bit": 0
+    },
+    "snapshot": {
+      "phase": "Dreaming",
+      "version": 3,
+      "world": "L",
+      "channel": "echo",
+      "mode": "rehearsal",
+      "atlasRevision": "e96e62142078ad90f1b27664cb961f5e54e6f66661525c5da8f7cca7082f907d",
+      "trace": [
+        {
+          "iris": 0,
+          "echo": 0
+        }
+      ],
+      "pending": {},
+      "draw": null
+    },
+    "receipt": {
+      "meaning": "{\"action\":\"choose\",\"world\":null,\"channel\":null,\"seat\":\"echo\",\"bit\":0,\"beat\":null,\"mode\":null,\"drawMode\":null,\"ticketIndex\":null,\"atlasRevision\":null}",
+      "snapshot": {
+        "phase": "Dreaming",
+        "version": 3,
+        "world": "L",
+        "channel": "echo",
+        "mode": "rehearsal",
+        "atlasRevision": "e96e62142078ad90f1b27664cb961f5e54e6f66661525c5da8f7cca7082f907d",
+        "trace": [
+          {
+            "iris": 0,
+            "echo": 0
+          }
+        ],
+        "pending": {},
+        "draw": null
+      },
+      "at": "2027-01-01T10:09:48.263Z"
+    },
+    "at": "2027-01-01T10:09:48.263Z"
+  },
+  {
+    "seq": 4,
+    "dive": "tidal-stair",
+    "version": 4,
+    "actor": "echo",
+    "key": "0aec9f39-b3d0-4264-a30c-e674afc70c40",
+    "command": {
+      "key": "0aec9f39-b3d0-4264-a30c-e674afc70c40",
+      "action": "choose",
+      "seat": "echo",
+      "bit": 1
+    },
+    "snapshot": {
+      "phase": "Dreaming",
+      "version": 4,
+      "world": "L",
+      "channel": "echo",
+      "mode": "rehearsal",
+      "atlasRevision": "e96e62142078ad90f1b27664cb961f5e54e6f66661525c5da8f7cca7082f907d",
+      "trace": [
+        {
+          "iris": 0,
+          "echo": 0
+        }
+      ],
+      "pending": {
+        "echo": 1
+      },
+      "draw": null
+    },
+    "receipt": {
+      "meaning": "{\"action\":\"choose\",\"world\":null,\"channel\":null,\"seat\":\"echo\",\"bit\":1,\"beat\":null,\"mode\":null,\"drawMode\":null,\"ticketIndex\":null,\"atlasRevision\":null}",
+      "snapshot": {
+        "phase": "Dreaming",
+        "version": 4,
+        "world": "L",
+        "channel": "echo",
+        "mode": "rehearsal",
+        "atlasRevision": "e96e62142078ad90f1b27664cb961f5e54e6f66661525c5da8f7cca7082f907d",
+        "trace": [
+          {
+            "iris": 0,
+            "echo": 0
+          }
+        ],
+        "pending": {
+          "echo": 1
+        },
+        "draw": null
+      },
+      "at": "2027-01-01T10:09:48.270Z"
+    },
+    "at": "2027-01-01T10:09:48.270Z"
+  },
+  {
+    "seq": 5,
+    "dive": "tidal-stair",
+    "version": 5,
+    "actor": "iris",
+    "key": "b4b6dd21-b639-412f-a383-5192b898d47b",
+    "command": {
+      "key": "b4b6dd21-b639-412f-a383-5192b898d47b",
+      "action": "choose",
+      "seat": "iris",
+      "bit": 1
+    },
+    "snapshot": {
+      "phase": "Dreaming",
+      "version": 5,
+      "world": "L",
+      "channel": "echo",
+      "mode": "rehearsal",
+      "atlasRevision": "e96e62142078ad90f1b27664cb961f5e54e6f66661525c5da8f7cca7082f907d",
+      "trace": [
+        {
+          "iris": 0,
+          "echo": 0
+        },
+        {
+          "iris": 1,
+          "echo": 1
+        }
+      ],
+      "pending": {},
+      "draw": null
+    },
+    "receipt": {
+      "meaning": "{\"action\":\"choose\",\"world\":null,\"channel\":null,\"seat\":\"iris\",\"bit\":1,\"beat\":null,\"mode\":null,\"drawMode\":null,\"ticketIndex\":null,\"atlasRevision\":null}",
+      "snapshot": {
+        "phase": "Dreaming",
+        "version": 5,
+        "world": "L",
+        "channel": "echo",
+        "mode": "rehearsal",
+        "atlasRevision": "e96e62142078ad90f1b27664cb961f5e54e6f66661525c5da8f7cca7082f907d",
+        "trace": [
+          {
+            "iris": 0,
+            "echo": 0
+          },
+          {
+            "iris": 1,
+            "echo": 1
+          }
+        ],
+        "pending": {},
+        "draw": null
+      },
+      "at": "2027-01-01T10:09:48.277Z"
+    },
+    "at": "2027-01-01T10:09:48.277Z"
+  },
+  {
+    "seq": 6,
+    "dive": "tidal-stair",
+    "version": 6,
+    "actor": "iris",
+    "key": "30ac9e69-4cae-40d8-9403-46adf2cc275b",
+    "command": {
+      "key": "30ac9e69-4cae-40d8-9403-46adf2cc275b",
+      "action": "choose",
+      "seat": "iris",
+      "bit": 1
+    },
+    "snapshot": {
+      "phase": "Dreaming",
+      "version": 6,
+      "world": "L",
+      "channel": "echo",
+      "mode": "rehearsal",
+      "atlasRevision": "e96e62142078ad90f1b27664cb961f5e54e6f66661525c5da8f7cca7082f907d",
+      "trace": [
+        {
+          "iris": 0,
+          "echo": 0
+        },
+        {
+          "iris": 1,
+          "echo": 1
+        }
+      ],
+      "pending": {
+        "iris": 1
+      },
+      "draw": null
+    },
+    "receipt": {
+      "meaning": "{\"action\":\"choose\",\"world\":null,\"channel\":null,\"seat\":\"iris\",\"bit\":1,\"beat\":null,\"mode\":null,\"drawMode\":null,\"ticketIndex\":null,\"atlasRevision\":null}",
+      "snapshot": {
+        "phase": "Dreaming",
+        "version": 6,
+        "world": "L",
+        "channel": "echo",
+        "mode": "rehearsal",
+        "atlasRevision": "e96e62142078ad90f1b27664cb961f5e54e6f66661525c5da8f7cca7082f907d",
+        "trace": [
+          {
+            "iris": 0,
+            "echo": 0
+          },
+          {
+            "iris": 1,
+            "echo": 1
+          }
+        ],
+        "pending": {
+          "iris": 1
+        },
+        "draw": null
+      },
+      "at": "2027-01-01T10:09:48.284Z"
+    },
+    "at": "2027-01-01T10:09:48.284Z"
+  },
+  {
+    "seq": 7,
+    "dive": "tidal-stair",
+    "version": 7,
+    "actor": "echo",
+    "key": "e2dde87d-7f0a-4553-bf3b-1c69e0427e5a",
+    "command": {
+      "key": "e2dde87d-7f0a-4553-bf3b-1c69e0427e5a",
+      "action": "choose",
+      "seat": "echo",
+      "bit": 0
+    },
+    "snapshot": {
+      "phase": "Awake",
+      "version": 7,
+      "world": "L",
+      "channel": "echo",
+      "mode": "rehearsal",
+      "atlasRevision": "e96e62142078ad90f1b27664cb961f5e54e6f66661525c5da8f7cca7082f907d",
+      "trace": [
+        {
+          "iris": 0,
+          "echo": 0
+        },
+        {
+          "iris": 1,
+          "echo": 1
+        },
+        {
+          "iris": 1,
+          "echo": 0
+        }
+      ],
+      "pending": {},
+      "draw": null
+    },
+    "receipt": {
+      "meaning": "{\"action\":\"choose\",\"world\":null,\"channel\":null,\"seat\":\"echo\",\"bit\":0,\"beat\":null,\"mode\":null,\"drawMode\":null,\"ticketIndex\":null,\"atlasRevision\":null}",
+      "snapshot": {
+        "phase": "Awake",
+        "version": 7,
+        "world": "L",
+        "channel": "echo",
+        "mode": "rehearsal",
+        "atlasRevision": "e96e62142078ad90f1b27664cb961f5e54e6f66661525c5da8f7cca7082f907d",
+        "trace": [
+          {
+            "iris": 0,
+            "echo": 0
+          },
+          {
+            "iris": 1,
+            "echo": 1
+          },
+          {
+            "iris": 1,
+            "echo": 0
+          }
+        ],
+        "pending": {},
+        "draw": null
+      },
+      "at": "2027-01-01T10:09:48.289Z"
+    },
+    "at": "2027-01-01T10:09:48.289Z"
+  },
+  {
+    "seq": 8,
+    "dive": "tidal-stair",
+    "version": 8,
+    "actor": "keeper",
+    "key": "1e1f1d9b-4f91-4cb3-8240-e18b4bd4e7e8",
+    "command": {
+      "key": "1e1f1d9b-4f91-4cb3-8240-e18b4bd4e7e8",
+      "action": "publish"
+    },
+    "snapshot": {
+      "phase": "Published",
+      "version": 8,
+      "world": "L",
+      "channel": "echo",
+      "mode": "rehearsal",
+      "atlasRevision": "e96e62142078ad90f1b27664cb961f5e54e6f66661525c5da8f7cca7082f907d",
+      "trace": [
+        {
+          "iris": 0,
+          "echo": 0
+        },
+        {
+          "iris": 1,
+          "echo": 1
+        },
+        {
+          "iris": 1,
+          "echo": 0
+        }
+      ],
+      "pending": {},
+      "draw": null
+    },
+    "receipt": {
+      "meaning": "{\"action\":\"publish\",\"world\":null,\"channel\":null,\"seat\":null,\"bit\":null,\"beat\":null,\"mode\":null,\"drawMode\":null,\"ticketIndex\":null,\"atlasRevision\":null}",
+      "snapshot": {
+        "phase": "Published",
+        "version": 8,
+        "world": "L",
+        "channel": "echo",
+        "mode": "rehearsal",
+        "atlasRevision": "e96e62142078ad90f1b27664cb961f5e54e6f66661525c5da8f7cca7082f907d",
+        "trace": [
+          {
+            "iris": 0,
+            "echo": 0
+          },
+          {
+            "iris": 1,
+            "echo": 1
+          },
+          {
+            "iris": 1,
+            "echo": 0
+          }
+        ],
+        "pending": {},
+        "draw": null
+      },
+      "at": "2027-01-01T10:09:48.297Z"
+    },
+    "at": "2027-01-01T10:09:48.297Z"
+  }
+]

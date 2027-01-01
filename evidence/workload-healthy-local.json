@@ -1,0 +1,38 @@
+{
+  "label": "healthy-local",
+  "baseUrl": "http://127.0.0.1:3098",
+  "startedAt": "2027-01-01T10:09:39.620Z",
+  "elapsedMs": 5095.64,
+  "warmupReads": 100,
+  "measuredRequests": 1500,
+  "mix": {
+    "concurrentChoiceRequests": 300,
+    "retries": 100,
+    "historicalReads": 100,
+    "policyJobs": 20,
+    "liveReads": 980
+  },
+  "preOpenedDives": 50,
+  "nodesSeen": {
+    "Zeta19": 1500
+  },
+  "unexpectedFailures": 0,
+  "unexpectedFailureRatePct": 0,
+  "deliberateConflicts": 0,
+  "timeouts": 0,
+  "p95ms": {
+    "liveRead": 108.1,
+    "historicalRead": 114.73,
+    "choice": 309.2,
+    "retry": 1141.71,
+    "policyJob": 278.38
+  },
+  "counts": {
+    "liveRead": 980,
+    "historicalRead": 100,
+    "choice": 300,
+    "retry": 100,
+    "policyJob": 20
+  },
+  "targetMet": true
+}

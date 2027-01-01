@@ -1,0 +1,12 @@
+node_modules
+dist
+public
+*.sqlite*
+.env
+.git
+coverage
+*.log
+.env.local
+*- Copy*
+
+exports/

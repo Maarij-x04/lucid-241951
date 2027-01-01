@@ -1,0 +1,206 @@
+{
+  "rawHistory": [
+    {
+      "opId": "o",
+      "client": "k",
+      "localOrder": 1,
+      "actor": "keeper",
+      "key": "o",
+      "invokeAt": 0,
+      "completeAt": 2,
+      "args": {
+        "action": "open",
+        "world": "D",
+        "channel": "iris"
+      },
+      "response": {
+        "ok": true,
+        "status": 200,
+        "version": 1
+      }
+    },
+    {
+      "opId": "i1",
+      "client": "i",
+      "localOrder": 1,
+      "actor": "iris",
+      "key": "i1",
+      "invokeAt": 3,
+      "completeAt": 5,
+      "args": {
+        "action": "choose",
+        "seat": "iris",
+        "bit": 0,
+        "beat": 1
+      },
+      "response": {
+        "ok": true,
+        "status": 200,
+        "version": 2
+      }
+    },
+    {
+      "opId": "e1",
+      "client": "e",
+      "localOrder": 1,
+      "actor": "echo",
+      "key": "e1",
+      "invokeAt": 3,
+      "completeAt": 5,
+      "args": {
+        "action": "choose",
+        "seat": "echo",
+        "bit": 0,
+        "beat": 1
+      },
+      "response": {
+        "ok": true,
+        "status": 200,
+        "version": 3
+      }
+    },
+    {
+      "opId": "i2",
+      "client": "i",
+      "localOrder": 2,
+      "actor": "iris",
+      "key": "i2",
+      "invokeAt": 6,
+      "completeAt": 10,
+      "args": {
+        "action": "choose",
+        "seat": "iris",
+        "bit": 1,
+        "beat": 2
+      },
+      "response": {
+        "ok": true,
+        "status": 200,
+        "version": 4
+      }
+    },
+    {
+      "opId": "e2",
+      "client": "e",
+      "localOrder": 2,
+      "actor": "echo",
+      "key": "e2",
+      "invokeAt": 6,
+      "completeAt": 10,
+      "args": {
+        "action": "choose",
+        "seat": "echo",
+        "bit": 0,
+        "beat": 2
+      },
+      "response": {
+        "ok": true,
+        "status": 200,
+        "version": 5
+      }
+    },
+    {
+      "opId": "i3",
+      "client": "i",
+      "localOrder": 3,
+      "actor": "iris",
+      "key": "i3",
+      "invokeAt": 11,
+      "completeAt": 16,
+      "args": {
+        "action": "choose",
+        "seat": "iris",
+        "bit": 0,
+        "beat": 3
+      },
+      "response": {
+        "ok": true,
+        "status": 200,
+        "version": 6
+      }
+    },
+    {
+      "opId": "pub_race",
+      "client": "k",
+      "localOrder": 2,
+      "actor": "keeper",
+      "key": "pr",
+      "invokeAt": 12,
+      "completeAt": 14,
+      "args": {
+        "action": "publish"
+      },
+      "response": {
+        "ok": false,
+        "status": 409
+      }
+    },
+    {
+      "opId": "e3",
+      "client": "e",
+      "localOrder": 3,
+      "actor": "echo",
+      "key": "e3",
+      "invokeAt": 11,
+      "completeAt": 16,
+      "args": {
+        "action": "choose",
+        "seat": "echo",
+        "bit": 1,
+        "beat": 3
+      },
+      "response": {
+        "ok": true,
+        "status": 200,
+        "version": 7,
+        "phase": "Awake"
+      }
+    }
+  ],
+  "checkerResult": {
+    "linearizable": true,
+    "legalOrder": [
+      "o",
+      "i1",
+      "e1",
+      "i2",
+      "e2",
+      "i3",
+      "pub_race",
+      "e3"
+    ],
+    "finalState": {
+      "phase": "Awake",
+      "version": 7,
+      "world": "D",
+      "channel": "iris",
+      "trace": [
+        {
+          "iris": 0,
+          "echo": 0
+        },
+        {
+          "iris": 1,
+          "echo": 0
+        },
+        {
+          "iris": 0,
+          "echo": 1
+        }
+      ],
+      "pending": {}
+    },
+    "shortestFailingPrefix": null,
+    "firstContradiction": null
+  },
+  "alteredHistoryResult": {
+    "linearizable": false,
+    "legalOrder": null,
+    "finalState": null,
+    "shortestFailingPrefix": [
+      "o",
+      "e1"
+    ],
+    "firstContradiction": "e1: Expected version=2, got 3"
+  }
+}

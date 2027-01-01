@@ -1,0 +1,183 @@
+{
+  "atlas": {
+    "title": "First Rehearsal",
+    "weights": [
+      2,
+      5
+    ],
+    "sendAfter": 1,
+    "worlds": [
+      {
+        "id": "A",
+        "place": "First Rehearsal",
+        "iris": "00",
+        "echo": "00",
+        "link": "clear",
+        "tiles": [
+          "+--+",
+          "-++X"
+        ]
+      },
+      {
+        "id": "B",
+        "place": "First Rehearsal",
+        "iris": "00",
+        "echo": "00",
+        "link": "clear",
+        "tiles": [
+          "+--+",
+          "-+++"
+        ]
+      }
+    ]
+  },
+  "run1_iris_1_0_echo_0_1": {
+    "total": 5,
+    "diagnosticPoints": 5,
+    "eligibleScore": 5,
+    "broken": false,
+    "firstFractureBeat": null,
+    "firstFractureReason": null,
+    "log": [
+      {
+        "beat": 1,
+        "iris": 1,
+        "echo": 0,
+        "tilePos": 2,
+        "tileStr": "+--+",
+        "tile": "-",
+        "points": 0,
+        "total": 0,
+        "diagnosticTotal": 0,
+        "broken": false,
+        "fractureReason": null
+      },
+      {
+        "beat": 2,
+        "iris": 0,
+        "echo": 1,
+        "tilePos": 1,
+        "tileStr": "-++X",
+        "tile": "+",
+        "points": 5,
+        "total": 5,
+        "diagnosticTotal": 5,
+        "broken": false,
+        "fractureReason": null
+      }
+    ]
+  },
+  "run2_iris_1_1_echo_0_1": {
+    "total": 0,
+    "diagnosticPoints": 0,
+    "eligibleScore": null,
+    "broken": true,
+    "firstFractureBeat": 2,
+    "firstFractureReason": "X",
+    "log": [
+      {
+        "beat": 1,
+        "iris": 1,
+        "echo": 0,
+        "tilePos": 2,
+        "tileStr": "+--+",
+        "tile": "-",
+        "points": 0,
+        "total": 0,
+        "diagnosticTotal": 0,
+        "broken": false,
+        "fractureReason": null
+      },
+      {
+        "beat": 2,
+        "iris": 1,
+        "echo": 1,
+        "tilePos": 3,
+        "tileStr": "-++X",
+        "tile": "X",
+        "points": 0,
+        "total": 0,
+        "diagnosticTotal": 0,
+        "broken": true,
+        "fractureReason": "X"
+      }
+    ]
+  },
+  "indistinguishableWorlds_A_and_B": {
+    "worldA_iris": "000",
+    "worldB_iris": "000",
+    "worldA_echo": "000",
+    "worldB_echo": "011"
+  },
+  "generatedSample": {
+    "title": "Generated Atlas (seed 2026)",
+    "weights": [
+      5,
+      3,
+      6
+    ],
+    "sendAfter": 2,
+    "worlds": [
+      {
+        "id": "A",
+        "place": "Salt bridge",
+        "iris": "001",
+        "echo": "100",
+        "link": "clear",
+        "tiles": [
+          "+-++",
+          "+++X",
+          "-+++"
+        ]
+      },
+      {
+        "id": "B",
+        "place": "Glass cistern",
+        "iris": "001",
+        "echo": "100",
+        "link": "lost",
+        "tiles": [
+          "+XX-",
+          "++++",
+          "--+X"
+        ]
+      },
+      {
+        "id": "C",
+        "place": "Copper arch",
+        "iris": "000",
+        "echo": "110",
+        "link": "clear",
+        "tiles": [
+          "--++",
+          "X+X-",
+          "+++X"
+        ]
+      },
+      {
+        "id": "D",
+        "place": "Mill staircase",
+        "iris": "111",
+        "echo": "101",
+        "link": "clear",
+        "tiles": [
+          "+--X",
+          "++++",
+          "XX++"
+        ]
+      },
+      {
+        "id": "E",
+        "place": "North weir",
+        "iris": "010",
+        "echo": "110",
+        "link": "clear",
+        "tiles": [
+          "-X+-",
+          "-+XX",
+          "XXXX"
+        ]
+      }
+    ]
+  }
+}

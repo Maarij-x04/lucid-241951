@@ -1,0 +1,238 @@
+{
+  "contract": {
+    "keeper": {
+      "Asleep": [
+        "phase",
+        "version",
+        "title",
+        "atlasRevision",
+        "mode"
+      ],
+      "Dreaming": [
+        "phase",
+        "version",
+        "world",
+        "channel",
+        "title",
+        "atlasRevision",
+        "mode",
+        "trace",
+        "pending",
+        "result",
+        "draw"
+      ],
+      "Awake": [
+        "phase",
+        "version",
+        "world",
+        "channel",
+        "title",
+        "atlasRevision",
+        "mode",
+        "trace",
+        "pending",
+        "result",
+        "draw"
+      ],
+      "Published": [
+        "phase",
+        "version",
+        "world",
+        "channel",
+        "title",
+        "atlasRevision",
+        "mode",
+        "trace",
+        "pending",
+        "result",
+        "draw"
+      ]
+    },
+    "iris": {
+      "Asleep": [
+        "phase",
+        "version",
+        "title",
+        "atlasRevision"
+      ],
+      "Dreaming": [
+        "phase",
+        "channel",
+        "title",
+        "atlasRevision",
+        "mode",
+        "beat",
+        "submitted",
+        "signal",
+        "prescribed"
+      ],
+      "Awake": [
+        "phase",
+        "channel",
+        "title",
+        "atlasRevision",
+        "mode",
+        "beat",
+        "submitted",
+        "signal"
+      ],
+      "Published": [
+        "phase",
+        "version",
+        "world",
+        "channel",
+        "title",
+        "atlasRevision",
+        "mode",
+        "trace",
+        "pending",
+        "result",
+        "draw"
+      ]
+    },
+    "echo": {
+      "Asleep": [
+        "phase",
+        "version",
+        "title",
+        "atlasRevision"
+      ],
+      "Dreaming": [
+        "phase",
+        "channel",
+        "title",
+        "atlasRevision",
+        "mode",
+        "beat",
+        "submitted",
+        "signal",
+        "prescribed"
+      ],
+      "Awake": [
+        "phase",
+        "channel",
+        "title",
+        "atlasRevision",
+        "mode",
+        "beat",
+        "submitted",
+        "signal"
+      ],
+      "Published": [
+        "phase",
+        "version",
+        "world",
+        "channel",
+        "title",
+        "atlasRevision",
+        "mode",
+        "trace",
+        "pending",
+        "result",
+        "draw"
+      ]
+    },
+    "audience": {
+      "Asleep": [
+        "phase",
+        "version",
+        "title",
+        "atlasRevision"
+      ],
+      "Dreaming": [
+        "phase",
+        "version",
+        "title",
+        "atlasRevision",
+        "channel",
+        "beat"
+      ],
+      "Awake": [
+        "phase",
+        "version",
+        "title",
+        "atlasRevision",
+        "channel",
+        "beat"
+      ],
+      "Published": [
+        "phase",
+        "version",
+        "world",
+        "channel",
+        "title",
+        "atlasRevision",
+        "mode",
+        "trace",
+        "result",
+        "draw"
+      ]
+    }
+  },
+  "eligiblePairsInspected": 2,
+  "irisOnWorldA": {
+    "phase": "Dreaming",
+    "channel": "silent",
+    "title": "Lantern Canal",
+    "atlasRevision": "16cc310c1455aa3df741f78ca2cdaaf5ec16351e621200077a13489947e4c63b",
+    "mode": "rehearsal",
+    "beat": 1,
+    "submitted": false,
+    "signal": {
+      "seat": "iris",
+      "prefix": "0",
+      "own": "",
+      "message": "_",
+      "key": "iris/0//_"
+    }
+  },
+  "irisOnWorldB": {
+    "phase": "Dreaming",
+    "channel": "silent",
+    "title": "Lantern Canal",
+    "atlasRevision": "16cc310c1455aa3df741f78ca2cdaaf5ec16351e621200077a13489947e4c63b",
+    "mode": "rehearsal",
+    "beat": 1,
+    "submitted": false,
+    "signal": {
+      "seat": "iris",
+      "prefix": "0",
+      "own": "",
+      "message": "_",
+      "key": "iris/0//_"
+    }
+  },
+  "irisOnWorldAAfterEchoSealed": {
+    "phase": "Dreaming",
+    "channel": "silent",
+    "title": "Lantern Canal",
+    "atlasRevision": "16cc310c1455aa3df741f78ca2cdaaf5ec16351e621200077a13489947e4c63b",
+    "mode": "rehearsal",
+    "beat": 1,
+    "submitted": false,
+    "signal": {
+      "seat": "iris",
+      "prefix": "0",
+      "own": "",
+      "message": "_",
+      "key": "iris/0//_"
+    }
+  },
+  "allIdentical": true,
+  "orSetConcurrentMerge": [
+    {
+      "key": "1\u0000Lantern",
+      "beat": 1,
+      "text": "Lantern",
+      "tags": [
+        "t2"
+      ],
+      "authors": [
+        "echo"
+      ],
+      "latestVersion": 8,
+      "tag": "t2",
+      "version": 8
+    }
+  ]
+}

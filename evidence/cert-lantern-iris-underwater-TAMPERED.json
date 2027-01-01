@@ -1,0 +1,462 @@
+{
+  "schemaVersion": "1.0",
+  "atlasRevision": "16cc310c1455aa3df741f78ca2cdaaf5ec16351e621200077a13489947e4c63b",
+  "atlasTitle": "Lantern Canal",
+  "channel": "iris",
+  "underwater": true,
+  "mode": "underwater",
+  "worldOrder": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "caseOrder": [
+    "A:clear",
+    "A:lost",
+    "B:clear",
+    "B:lost",
+    "C:clear",
+    "C:lost",
+    "D:clear",
+    "D:lost"
+  ],
+  "cases": [
+    {
+      "caseId": "A:clear",
+      "world": "A",
+      "place": "Clock steps",
+      "effectiveLink": "clear",
+      "isOriginal": true
+    },
+    {
+      "caseId": "A:lost",
+      "world": "A",
+      "place": "Clock steps",
+      "effectiveLink": "lost",
+      "isOriginal": false
+    },
+    {
+      "caseId": "B:clear",
+      "world": "B",
+      "place": "Orchard",
+      "effectiveLink": "clear",
+      "isOriginal": true
+    },
+    {
+      "caseId": "B:lost",
+      "world": "B",
+      "place": "Orchard",
+      "effectiveLink": "lost",
+      "isOriginal": false
+    },
+    {
+      "caseId": "C:clear",
+      "world": "C",
+      "place": "East ferry",
+      "effectiveLink": "clear",
+      "isOriginal": true
+    },
+    {
+      "caseId": "C:lost",
+      "world": "C",
+      "place": "East ferry",
+      "effectiveLink": "lost",
+      "isOriginal": false
+    },
+    {
+      "caseId": "D:clear",
+      "world": "D",
+      "place": "Bell market",
+      "effectiveLink": "clear",
+      "isOriginal": true
+    },
+    {
+      "caseId": "D:lost",
+      "world": "D",
+      "place": "Bell market",
+      "effectiveLink": "lost",
+      "isOriginal": false
+    }
+  ],
+  "value": {
+    "num": "99",
+    "den": "1",
+    "text": "99",
+    "approx": 99
+  },
+  "pureFloor": 3,
+  "gainOverPure": {
+    "num": "9",
+    "den": "2",
+    "text": "9/2",
+    "approx": 4.5
+  },
+  "ticketTotal": "4",
+  "supported": [
+    {
+      "index": 0,
+      "canonical": "echo/0//_=0\necho/00/0/_=1\necho/000/01/0=0\necho/000/01/1=0\necho/000/01/?=0\necho/01/0/_=1\necho/011/01/0=0\necho/011/01/1=1\necho/011/01/?=0\niris/0//_=0\niris/00/0/_=0\niris/000/00/_=0\niris/01/0/_=1\niris/011/01/_=0",
+      "policy": {
+        "echo/0//_": 0,
+        "echo/00/0/_": 1,
+        "echo/000/01/0": 0,
+        "echo/000/01/1": 0,
+        "echo/000/01/?": 0,
+        "echo/01/0/_": 1,
+        "echo/011/01/0": 0,
+        "echo/011/01/1": 1,
+        "echo/011/01/?": 0,
+        "iris/0//_": 0,
+        "iris/00/0/_": 0,
+        "iris/000/00/_": 0,
+        "iris/01/0/_": 1,
+        "iris/011/01/_": 0
+      },
+      "pay": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        3
+      ],
+      "probability": {
+        "num": "1",
+        "den": "4",
+        "text": "1/4",
+        "approx": 0.25
+      },
+      "tickets": "1",
+      "dualExpectation": {
+        "num": "15",
+        "den": "2",
+        "text": "15/2",
+        "approx": 7.5
+      }
+    },
+    {
+      "index": 1,
+      "canonical": "echo/0//_=0\necho/00/0/_=1\necho/000/01/0=0\necho/000/01/1=0\necho/000/01/?=0\necho/01/0/_=1\necho/011/01/0=0\necho/011/01/1=1\necho/011/01/?=1\niris/0//_=0\niris/00/0/_=0\niris/000/00/_=0\niris/01/0/_=1\niris/011/01/_=0",
+      "policy": {
+        "echo/0//_": 0,
+        "echo/00/0/_": 1,
+        "echo/000/01/0": 0,
+        "echo/000/01/1": 0,
+        "echo/000/01/?": 0,
+        "echo/01/0/_": 1,
+        "echo/011/01/0": 0,
+        "echo/011/01/1": 1,
+        "echo/011/01/?": 1,
+        "iris/0//_": 0,
+        "iris/00/0/_": 0,
+        "iris/000/00/_": 0,
+        "iris/01/0/_": 1,
+        "iris/011/01/_": 0
+      },
+      "pay": [
+        9,
+        9,
+        9,
+        3,
+        9,
+        9,
+        9,
+        9
+      ],
+      "probability": {
+        "num": "1",
+        "den": "4",
+        "text": "1/4",
+        "approx": 0.25
+      },
+      "tickets": "1",
+      "dualExpectation": {
+        "num": "15",
+        "den": "2",
+        "text": "15/2",
+        "approx": 7.5
+      }
+    },
+    {
+      "index": 2,
+      "canonical": "echo/0//_=0\necho/00/0/_=1\necho/000/01/0=0\necho/000/01/1=1\necho/000/01/?=0\necho/01/0/_=1\necho/011/01/0=0\necho/011/01/1=0\necho/011/01/?=0\niris/0//_=0\niris/00/0/_=0\niris/000/00/_=0\niris/01/0/_=1\niris/011/01/_=1",
+      "policy": {
+        "echo/0//_": 0,
+        "echo/00/0/_": 1,
+        "echo/000/01/0": 0,
+        "echo/000/01/1": 1,
+        "echo/000/01/?": 0,
+        "echo/01/0/_": 1,
+        "echo/011/01/0": 0,
+        "echo/011/01/1": 0,
+        "echo/011/01/?": 0,
+        "iris/0//_": 0,
+        "iris/00/0/_": 0,
+        "iris/000/00/_": 0,
+        "iris/01/0/_": 1,
+        "iris/011/01/_": 1
+      },
+      "pay": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        3,
+        9,
+        9
+      ],
+      "probability": {
+        "num": "1",
+        "den": "4",
+        "text": "1/4",
+        "approx": 0.25
+      },
+      "tickets": "1",
+      "dualExpectation": {
+        "num": "15",
+        "den": "2",
+        "text": "15/2",
+        "approx": 7.5
+      }
+    },
+    {
+      "index": 3,
+      "canonical": "echo/0//_=0\necho/00/0/_=1\necho/000/01/0=0\necho/000/01/1=1\necho/000/01/?=0\necho/01/0/_=1\necho/011/01/0=1\necho/011/01/1=1\necho/011/01/?=1\niris/0//_=0\niris/00/0/_=1\niris/000/01/_=1\niris/01/0/_=0\niris/011/00/_=0",
+      "policy": {
+        "echo/0//_": 0,
+        "echo/00/0/_": 1,
+        "echo/000/01/0": 0,
+        "echo/000/01/1": 1,
+        "echo/000/01/?": 0,
+        "echo/01/0/_": 1,
+        "echo/011/01/0": 1,
+        "echo/011/01/1": 1,
+        "echo/011/01/?": 1,
+        "iris/0//_": 0,
+        "iris/00/0/_": 1,
+        "iris/000/01/_": 1,
+        "iris/01/0/_": 0,
+        "iris/011/00/_": 0
+      },
+      "pay": [
+        9,
+        3,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "probability": {
+        "num": "1",
+        "den": "4",
+        "text": "1/4",
+        "approx": 0.25
+      },
+      "tickets": "1",
+      "dualExpectation": {
+        "num": "15",
+        "den": "2",
+        "text": "15/2",
+        "approx": 7.5
+      }
+    }
+  ],
+  "ticketIntervals": [
+    {
+      "policyIndex": 0,
+      "start": "0",
+      "endExclusive": "1",
+      "tickets": "1"
+    },
+    {
+      "policyIndex": 1,
+      "start": "1",
+      "endExclusive": "2",
+      "tickets": "1"
+    },
+    {
+      "policyIndex": 2,
+      "start": "2",
+      "endExclusive": "3",
+      "tickets": "1"
+    },
+    {
+      "policyIndex": 3,
+      "start": "3",
+      "endExclusive": "4",
+      "tickets": "1"
+    }
+  ],
+  "dualDistribution": [
+    {
+      "caseId": "A:clear",
+      "world": "A",
+      "effectiveLink": "clear",
+      "weight": {
+        "num": "0",
+        "den": "1",
+        "text": "0",
+        "approx": 0
+      },
+      "expectedScore": {
+        "num": "9",
+        "den": "1",
+        "text": "9",
+        "approx": 9
+      },
+      "tight": false
+    },
+    {
+      "caseId": "A:lost",
+      "world": "A",
+      "effectiveLink": "lost",
+      "weight": {
+        "num": "1",
+        "den": "4",
+        "text": "1/4",
+        "approx": 0.25
+      },
+      "expectedScore": {
+        "num": "15",
+        "den": "2",
+        "text": "15/2",
+        "approx": 7.5
+      },
+      "tight": true
+    },
+    {
+      "caseId": "B:clear",
+      "world": "B",
+      "effectiveLink": "clear",
+      "weight": {
+        "num": "0",
+        "den": "1",
+        "text": "0",
+        "approx": 0
+      },
+      "expectedScore": {
+        "num": "9",
+        "den": "1",
+        "text": "9",
+        "approx": 9
+      },
+      "tight": false
+    },
+    {
+      "caseId": "B:lost",
+      "world": "B",
+      "effectiveLink": "lost",
+      "weight": {
+        "num": "1",
+        "den": "4",
+        "text": "1/4",
+        "approx": 0.25
+      },
+      "expectedScore": {
+        "num": "15",
+        "den": "2",
+        "text": "15/2",
+        "approx": 7.5
+      },
+      "tight": true
+    },
+    {
+      "caseId": "C:clear",
+      "world": "C",
+      "effectiveLink": "clear",
+      "weight": {
+        "num": "0",
+        "den": "1",
+        "text": "0",
+        "approx": 0
+      },
+      "expectedScore": {
+        "num": "9",
+        "den": "1",
+        "text": "9",
+        "approx": 9
+      },
+      "tight": false
+    },
+    {
+      "caseId": "C:lost",
+      "world": "C",
+      "effectiveLink": "lost",
+      "weight": {
+        "num": "1",
+        "den": "4",
+        "text": "1/4",
+        "approx": 0.25
+      },
+      "expectedScore": {
+        "num": "15",
+        "den": "2",
+        "text": "15/2",
+        "approx": 7.5
+      },
+      "tight": true
+    },
+    {
+      "caseId": "D:clear",
+      "world": "D",
+      "effectiveLink": "clear",
+      "weight": {
+        "num": "0",
+        "den": "1",
+        "text": "0",
+        "approx": 0
+      },
+      "expectedScore": {
+        "num": "9",
+        "den": "1",
+        "text": "9",
+        "approx": 9
+      },
+      "tight": false
+    },
+    {
+      "caseId": "D:lost",
+      "world": "D",
+      "effectiveLink": "lost",
+      "weight": {
+        "num": "1",
+        "den": "4",
+        "text": "1/4",
+        "approx": 0.25
+      },
+      "expectedScore": {
+        "num": "15",
+        "den": "2",
+        "text": "15/2",
+        "approx": 7.5
+      },
+      "tight": true
+    }
+  ],
+  "tightCases": [
+    "A:lost",
+    "B:lost",
+    "C:lost",
+    "D:lost"
+  ],
+  "worstCase": [
+    "A:lost",
+    "B:lost",
+    "C:lost",
+    "D:lost"
+  ],
+  "exhaustiveCoverage": {
+    "method": "exact_branch_and_bound_monotone_fracture",
+    "safeVectorCount": 280,
+    "exploredBranches": 6451,
+    "prunedBranches": 954,
+    "pivots": 4
+  },
+  "verifiedExact": true
+}

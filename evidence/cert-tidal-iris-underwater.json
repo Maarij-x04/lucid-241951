@@ -1,0 +1,591 @@
+{
+  "schemaVersion": "1.0",
+  "atlasRevision": "e96e62142078ad90f1b27664cb961f5e54e6f66661525c5da8f7cca7082f907d",
+  "atlasTitle": "The Rooms Below the Tide",
+  "channel": "iris",
+  "underwater": true,
+  "mode": "underwater",
+  "worldOrder": [
+    "K",
+    "L",
+    "M",
+    "N",
+    "P",
+    "Q",
+    "R"
+  ],
+  "caseOrder": [
+    "K:clear",
+    "K:lost",
+    "L:lost",
+    "M:clear",
+    "M:lost",
+    "N:clear",
+    "N:lost",
+    "P:lost",
+    "Q:clear",
+    "Q:lost",
+    "R:lost"
+  ],
+  "cases": [
+    {
+      "caseId": "K:clear",
+      "world": "K",
+      "place": "The bakery",
+      "effectiveLink": "clear",
+      "isOriginal": true
+    },
+    {
+      "caseId": "K:lost",
+      "world": "K",
+      "place": "The bakery",
+      "effectiveLink": "lost",
+      "isOriginal": false
+    },
+    {
+      "caseId": "L:lost",
+      "world": "L",
+      "place": "The loom",
+      "effectiveLink": "lost",
+      "isOriginal": true
+    },
+    {
+      "caseId": "M:clear",
+      "world": "M",
+      "place": "The jetty",
+      "effectiveLink": "clear",
+      "isOriginal": true
+    },
+    {
+      "caseId": "M:lost",
+      "world": "M",
+      "place": "The jetty",
+      "effectiveLink": "lost",
+      "isOriginal": false
+    },
+    {
+      "caseId": "N:clear",
+      "world": "N",
+      "place": "The cistern",
+      "effectiveLink": "clear",
+      "isOriginal": true
+    },
+    {
+      "caseId": "N:lost",
+      "world": "N",
+      "place": "The cistern",
+      "effectiveLink": "lost",
+      "isOriginal": false
+    },
+    {
+      "caseId": "P:lost",
+      "world": "P",
+      "place": "The fig tree",
+      "effectiveLink": "lost",
+      "isOriginal": true
+    },
+    {
+      "caseId": "Q:clear",
+      "world": "Q",
+      "place": "The kilns",
+      "effectiveLink": "clear",
+      "isOriginal": true
+    },
+    {
+      "caseId": "Q:lost",
+      "world": "Q",
+      "place": "The kilns",
+      "effectiveLink": "lost",
+      "isOriginal": false
+    },
+    {
+      "caseId": "R:lost",
+      "world": "R",
+      "place": "The lost stair",
+      "effectiveLink": "lost",
+      "isOriginal": true
+    }
+  ],
+  "value": {
+    "num": "25",
+    "den": "3",
+    "text": "25/3",
+    "approx": 8.333333333333
+  },
+  "pureFloor": 5,
+  "gainOverPure": {
+    "num": "10",
+    "den": "3",
+    "text": "10/3",
+    "approx": 3.333333333333
+  },
+  "ticketTotal": "9",
+  "supported": [
+    {
+      "index": 0,
+      "canonical": "echo/0//_=0\necho/00/0/0=0\necho/00/0/?=0\necho/001/00/0=0\necho/001/00/?=0\necho/01/0/0=0\necho/01/0/?=1\necho/010/00/0=0\necho/010/01/?=0\necho/1//_=0\necho/10/0/0=0\necho/10/0/?=0\necho/101/00/0=1\necho/101/00/?=1\niris/0//_=0\niris/00/0/_=1\niris/001/01/_=0\niris/1//_=0\niris/10/0/_=0\niris/101/00/_=1\niris/11/0/_=0\niris/110/00/_=0",
+      "policy": {
+        "echo/0//_": 0,
+        "echo/00/0/0": 0,
+        "echo/00/0/?": 0,
+        "echo/001/00/0": 0,
+        "echo/001/00/?": 0,
+        "echo/01/0/0": 0,
+        "echo/01/0/?": 1,
+        "echo/010/00/0": 0,
+        "echo/010/01/?": 0,
+        "echo/1//_": 0,
+        "echo/10/0/0": 0,
+        "echo/10/0/?": 0,
+        "echo/101/00/0": 1,
+        "echo/101/00/?": 1,
+        "iris/0//_": 0,
+        "iris/00/0/_": 1,
+        "iris/001/01/_": 0,
+        "iris/1//_": 0,
+        "iris/10/0/_": 0,
+        "iris/101/00/_": 1,
+        "iris/11/0/_": 0,
+        "iris/110/00/_": 0
+      },
+      "pay": [
+        10,
+        10,
+        7,
+        10,
+        10,
+        10,
+        5,
+        10,
+        10,
+        10,
+        10
+      ],
+      "probability": {
+        "num": "1",
+        "den": "9",
+        "text": "1/9",
+        "approx": 0.111111111111
+      },
+      "tickets": "1",
+      "dualExpectation": {
+        "num": "25",
+        "den": "3",
+        "text": "25/3",
+        "approx": 8.333333333333
+      }
+    },
+    {
+      "index": 1,
+      "canonical": "echo/0//_=0\necho/00/0/0=0\necho/00/0/?=0\necho/001/00/0=0\necho/001/00/?=0\necho/01/0/0=0\necho/01/0/?=1\necho/010/00/0=0\necho/010/01/?=1\necho/1//_=0\necho/10/0/0=0\necho/10/0/?=0\necho/101/00/0=1\necho/101/00/?=1\niris/0//_=0\niris/00/0/_=1\niris/001/01/_=0\niris/1//_=0\niris/10/0/_=0\niris/101/00/_=1\niris/11/0/_=0\niris/110/00/_=0",
+      "policy": {
+        "echo/0//_": 0,
+        "echo/00/0/0": 0,
+        "echo/00/0/?": 0,
+        "echo/001/00/0": 0,
+        "echo/001/00/?": 0,
+        "echo/01/0/0": 0,
+        "echo/01/0/?": 1,
+        "echo/010/00/0": 0,
+        "echo/010/01/?": 1,
+        "echo/1//_": 0,
+        "echo/10/0/0": 0,
+        "echo/10/0/?": 0,
+        "echo/101/00/0": 1,
+        "echo/101/00/?": 1,
+        "iris/0//_": 0,
+        "iris/00/0/_": 1,
+        "iris/001/01/_": 0,
+        "iris/1//_": 0,
+        "iris/10/0/_": 0,
+        "iris/101/00/_": 1,
+        "iris/11/0/_": 0,
+        "iris/110/00/_": 0
+      },
+      "pay": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        5,
+        10,
+        10,
+        10,
+        7
+      ],
+      "probability": {
+        "num": "2",
+        "den": "9",
+        "text": "2/9",
+        "approx": 0.222222222222
+      },
+      "tickets": "2",
+      "dualExpectation": {
+        "num": "25",
+        "den": "3",
+        "text": "25/3",
+        "approx": 8.333333333333
+      }
+    },
+    {
+      "index": 2,
+      "canonical": "echo/0//_=0\necho/00/0/0=0\necho/00/0/?=0\necho/001/00/0=0\necho/001/00/?=0\necho/01/0/0=1\necho/01/0/?=1\necho/010/01/0=0\necho/010/01/?=0\necho/1//_=0\necho/10/0/0=1\necho/10/0/?=1\necho/101/01/0=1\necho/101/01/?=1\niris/0//_=0\niris/00/0/_=1\niris/001/01/_=0\niris/1//_=0\niris/10/0/_=0\niris/101/00/_=1\niris/11/0/_=1\niris/110/01/_=0",
+      "policy": {
+        "echo/0//_": 0,
+        "echo/00/0/0": 0,
+        "echo/00/0/?": 0,
+        "echo/001/00/0": 0,
+        "echo/001/00/?": 0,
+        "echo/01/0/0": 1,
+        "echo/01/0/?": 1,
+        "echo/010/01/0": 0,
+        "echo/010/01/?": 0,
+        "echo/1//_": 0,
+        "echo/10/0/0": 1,
+        "echo/10/0/?": 1,
+        "echo/101/01/0": 1,
+        "echo/101/01/?": 1,
+        "iris/0//_": 0,
+        "iris/00/0/_": 1,
+        "iris/001/01/_": 0,
+        "iris/1//_": 0,
+        "iris/10/0/_": 0,
+        "iris/101/00/_": 1,
+        "iris/11/0/_": 1,
+        "iris/110/01/_": 0
+      },
+      "pay": [
+        5,
+        5,
+        7,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "probability": {
+        "num": "1",
+        "den": "3",
+        "text": "1/3",
+        "approx": 0.333333333333
+      },
+      "tickets": "3",
+      "dualExpectation": {
+        "num": "25",
+        "den": "3",
+        "text": "25/3",
+        "approx": 8.333333333333
+      }
+    },
+    {
+      "index": 3,
+      "canonical": "echo/0//_=0\necho/00/0/0=0\necho/00/0/?=0\necho/001/00/0=0\necho/001/00/?=0\necho/01/0/0=1\necho/01/0/?=1\necho/010/01/0=0\necho/010/01/?=1\necho/1//_=0\necho/10/0/0=0\necho/10/0/?=0\necho/101/00/0=1\necho/101/00/?=1\niris/0//_=0\niris/00/0/_=1\niris/001/01/_=0\niris/1//_=0\niris/10/0/_=0\niris/101/00/_=1\niris/11/0/_=1\niris/110/01/_=0",
+      "policy": {
+        "echo/0//_": 0,
+        "echo/00/0/0": 0,
+        "echo/00/0/?": 0,
+        "echo/001/00/0": 0,
+        "echo/001/00/?": 0,
+        "echo/01/0/0": 1,
+        "echo/01/0/?": 1,
+        "echo/010/01/0": 0,
+        "echo/010/01/?": 1,
+        "echo/1//_": 0,
+        "echo/10/0/0": 0,
+        "echo/10/0/?": 0,
+        "echo/101/00/0": 1,
+        "echo/101/00/?": 1,
+        "iris/0//_": 0,
+        "iris/00/0/_": 1,
+        "iris/001/01/_": 0,
+        "iris/1//_": 0,
+        "iris/10/0/_": 0,
+        "iris/101/00/_": 1,
+        "iris/11/0/_": 1,
+        "iris/110/01/_": 0
+      },
+      "pay": [
+        10,
+        10,
+        10,
+        5,
+        5,
+        10,
+        10,
+        10,
+        10,
+        10,
+        7
+      ],
+      "probability": {
+        "num": "1",
+        "den": "3",
+        "text": "1/3",
+        "approx": 0.333333333333
+      },
+      "tickets": "3",
+      "dualExpectation": {
+        "num": "25",
+        "den": "3",
+        "text": "25/3",
+        "approx": 8.333333333333
+      }
+    }
+  ],
+  "ticketIntervals": [
+    {
+      "policyIndex": 0,
+      "start": "0",
+      "endExclusive": "1",
+      "tickets": "1"
+    },
+    {
+      "policyIndex": 1,
+      "start": "1",
+      "endExclusive": "3",
+      "tickets": "2"
+    },
+    {
+      "policyIndex": 2,
+      "start": "3",
+      "endExclusive": "6",
+      "tickets": "3"
+    },
+    {
+      "policyIndex": 3,
+      "start": "6",
+      "endExclusive": "9",
+      "tickets": "3"
+    }
+  ],
+  "dualDistribution": [
+    {
+      "caseId": "K:clear",
+      "world": "K",
+      "effectiveLink": "clear",
+      "weight": {
+        "num": "2",
+        "den": "15",
+        "text": "2/15",
+        "approx": 0.133333333333
+      },
+      "expectedScore": {
+        "num": "25",
+        "den": "3",
+        "text": "25/3",
+        "approx": 8.333333333333
+      },
+      "tight": true
+    },
+    {
+      "caseId": "K:lost",
+      "world": "K",
+      "effectiveLink": "lost",
+      "weight": {
+        "num": "1",
+        "den": "5",
+        "text": "1/5",
+        "approx": 0.2
+      },
+      "expectedScore": {
+        "num": "25",
+        "den": "3",
+        "text": "25/3",
+        "approx": 8.333333333333
+      },
+      "tight": true
+    },
+    {
+      "caseId": "L:lost",
+      "world": "L",
+      "effectiveLink": "lost",
+      "weight": {
+        "num": "0",
+        "den": "1",
+        "text": "0",
+        "approx": 0
+      },
+      "expectedScore": {
+        "num": "26",
+        "den": "3",
+        "text": "26/3",
+        "approx": 8.666666666666
+      },
+      "tight": false
+    },
+    {
+      "caseId": "M:clear",
+      "world": "M",
+      "effectiveLink": "clear",
+      "weight": {
+        "num": "2",
+        "den": "15",
+        "text": "2/15",
+        "approx": 0.133333333333
+      },
+      "expectedScore": {
+        "num": "25",
+        "den": "3",
+        "text": "25/3",
+        "approx": 8.333333333333
+      },
+      "tight": true
+    },
+    {
+      "caseId": "M:lost",
+      "world": "M",
+      "effectiveLink": "lost",
+      "weight": {
+        "num": "1",
+        "den": "5",
+        "text": "1/5",
+        "approx": 0.2
+      },
+      "expectedScore": {
+        "num": "25",
+        "den": "3",
+        "text": "25/3",
+        "approx": 8.333333333333
+      },
+      "tight": true
+    },
+    {
+      "caseId": "N:clear",
+      "world": "N",
+      "effectiveLink": "clear",
+      "weight": {
+        "num": "0",
+        "den": "1",
+        "text": "0",
+        "approx": 0
+      },
+      "expectedScore": {
+        "num": "10",
+        "den": "1",
+        "text": "10",
+        "approx": 10
+      },
+      "tight": false
+    },
+    {
+      "caseId": "N:lost",
+      "world": "N",
+      "effectiveLink": "lost",
+      "weight": {
+        "num": "1",
+        "den": "3",
+        "text": "1/3",
+        "approx": 0.333333333333
+      },
+      "expectedScore": {
+        "num": "25",
+        "den": "3",
+        "text": "25/3",
+        "approx": 8.333333333333
+      },
+      "tight": true
+    },
+    {
+      "caseId": "P:lost",
+      "world": "P",
+      "effectiveLink": "lost",
+      "weight": {
+        "num": "0",
+        "den": "1",
+        "text": "0",
+        "approx": 0
+      },
+      "expectedScore": {
+        "num": "10",
+        "den": "1",
+        "text": "10",
+        "approx": 10
+      },
+      "tight": false
+    },
+    {
+      "caseId": "Q:clear",
+      "world": "Q",
+      "effectiveLink": "clear",
+      "weight": {
+        "num": "0",
+        "den": "1",
+        "text": "0",
+        "approx": 0
+      },
+      "expectedScore": {
+        "num": "10",
+        "den": "1",
+        "text": "10",
+        "approx": 10
+      },
+      "tight": false
+    },
+    {
+      "caseId": "Q:lost",
+      "world": "Q",
+      "effectiveLink": "lost",
+      "weight": {
+        "num": "0",
+        "den": "1",
+        "text": "0",
+        "approx": 0
+      },
+      "expectedScore": {
+        "num": "10",
+        "den": "1",
+        "text": "10",
+        "approx": 10
+      },
+      "tight": false
+    },
+    {
+      "caseId": "R:lost",
+      "world": "R",
+      "effectiveLink": "lost",
+      "weight": {
+        "num": "0",
+        "den": "1",
+        "text": "0",
+        "approx": 0
+      },
+      "expectedScore": {
+        "num": "25",
+        "den": "3",
+        "text": "25/3",
+        "approx": 8.333333333333
+      },
+      "tight": true
+    }
+  ],
+  "tightCases": [
+    "K:clear",
+    "K:lost",
+    "M:clear",
+    "M:lost",
+    "N:lost",
+    "R:lost"
+  ],
+  "worstCase": [
+    "K:clear",
+    "K:lost",
+    "M:clear",
+    "M:lost",
+    "N:lost",
+    "R:lost"
+  ],
+  "exhaustiveCoverage": {
+    "method": "exact_branch_and_bound_monotone_fracture",
+    "safeVectorCount": 1568,
+    "exploredBranches": 497015,
+    "prunedBranches": 160236,
+    "pivots": 12
+  },
+  "verifiedExact": true
+}

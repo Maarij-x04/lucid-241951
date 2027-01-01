@@ -1,0 +1,27 @@
+groups:
+  - name: lucid_alerts
+    rules:
+      - alert: LucidServiceStalled
+        expr: up{job="lucid"} == 0
+        for: 10s
+        labels:
+          severity: critical
+        annotations:
+          summary: "Lucid API replica unreachable"
+          description: "Replica {{ $labels.instance }} has been unreachable for more than 10 seconds."
+      - alert: LucidPublicationDelay
+        expr: lucid_interpretation_lag > 0
+        for: 15s
+        labels:
+          severity: warning
+        annotations:
+          summary: "Lucid publication/projection delay detected"
+          description: "Outbox projection lag has remained above 0 for more than 15 seconds."
+      - alert: LucidStalledPairs
+        expr: lucid_stalled_pairs > 0
+        for: 30s
+        labels:
+          severity: warning
+        annotations:
+          summary: "Stalled single-seat pair awaiting partner"
+          description: "One or more dives have had a single sealed seat awaiting resolution for >30s."

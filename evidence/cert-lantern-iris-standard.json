@@ -1,0 +1,205 @@
+{
+  "schemaVersion": "1.0",
+  "atlasRevision": "16cc310c1455aa3df741f78ca2cdaaf5ec16351e621200077a13489947e4c63b",
+  "atlasTitle": "Lantern Canal",
+  "channel": "iris",
+  "underwater": false,
+  "mode": "standard",
+  "worldOrder": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "caseOrder": [
+    "A:clear",
+    "B:clear",
+    "C:clear",
+    "D:clear"
+  ],
+  "cases": [
+    {
+      "caseId": "A:clear",
+      "world": "A",
+      "place": "Clock steps",
+      "effectiveLink": "clear",
+      "isOriginal": true
+    },
+    {
+      "caseId": "B:clear",
+      "world": "B",
+      "place": "Orchard",
+      "effectiveLink": "clear",
+      "isOriginal": true
+    },
+    {
+      "caseId": "C:clear",
+      "world": "C",
+      "place": "East ferry",
+      "effectiveLink": "clear",
+      "isOriginal": true
+    },
+    {
+      "caseId": "D:clear",
+      "world": "D",
+      "place": "Bell market",
+      "effectiveLink": "clear",
+      "isOriginal": true
+    }
+  ],
+  "value": {
+    "num": "9",
+    "den": "1",
+    "text": "9",
+    "approx": 9
+  },
+  "pureFloor": 9,
+  "gainOverPure": {
+    "num": "0",
+    "den": "1",
+    "text": "0",
+    "approx": 0
+  },
+  "ticketTotal": "1",
+  "supported": [
+    {
+      "index": 0,
+      "canonical": "echo/0//_=0\necho/00/0/_=1\necho/000/01/0=0\necho/000/01/1=0\necho/01/0/_=1\necho/011/01/0=0\necho/011/01/1=1\niris/0//_=0\niris/00/0/_=0\niris/000/00/_=0\niris/01/0/_=1\niris/011/01/_=0",
+      "policy": {
+        "echo/0//_": 0,
+        "echo/00/0/_": 1,
+        "echo/000/01/0": 0,
+        "echo/000/01/1": 0,
+        "echo/01/0/_": 1,
+        "echo/011/01/0": 0,
+        "echo/011/01/1": 1,
+        "iris/0//_": 0,
+        "iris/00/0/_": 0,
+        "iris/000/00/_": 0,
+        "iris/01/0/_": 1,
+        "iris/011/01/_": 0
+      },
+      "pay": [
+        9,
+        9,
+        9,
+        9
+      ],
+      "probability": {
+        "num": "1",
+        "den": "1",
+        "text": "1",
+        "approx": 1
+      },
+      "tickets": "1",
+      "dualExpectation": {
+        "num": "9",
+        "den": "1",
+        "text": "9",
+        "approx": 9
+      }
+    }
+  ],
+  "ticketIntervals": [
+    {
+      "policyIndex": 0,
+      "start": "0",
+      "endExclusive": "1",
+      "tickets": "1"
+    }
+  ],
+  "dualDistribution": [
+    {
+      "caseId": "A:clear",
+      "world": "A",
+      "effectiveLink": "clear",
+      "weight": {
+        "num": "1",
+        "den": "1",
+        "text": "1",
+        "approx": 1
+      },
+      "expectedScore": {
+        "num": "9",
+        "den": "1",
+        "text": "9",
+        "approx": 9
+      },
+      "tight": true
+    },
+    {
+      "caseId": "B:clear",
+      "world": "B",
+      "effectiveLink": "clear",
+      "weight": {
+        "num": "0",
+        "den": "1",
+        "text": "0",
+        "approx": 0
+      },
+      "expectedScore": {
+        "num": "9",
+        "den": "1",
+        "text": "9",
+        "approx": 9
+      },
+      "tight": true
+    },
+    {
+      "caseId": "C:clear",
+      "world": "C",
+      "effectiveLink": "clear",
+      "weight": {
+        "num": "0",
+        "den": "1",
+        "text": "0",
+        "approx": 0
+      },
+      "expectedScore": {
+        "num": "9",
+        "den": "1",
+        "text": "9",
+        "approx": 9
+      },
+      "tight": true
+    },
+    {
+      "caseId": "D:clear",
+      "world": "D",
+      "effectiveLink": "clear",
+      "weight": {
+        "num": "0",
+        "den": "1",
+        "text": "0",
+        "approx": 0
+      },
+      "expectedScore": {
+        "num": "9",
+        "den": "1",
+        "text": "9",
+        "approx": 9
+      },
+      "tight": true
+    }
+  ],
+  "tightCases": [
+    "A:clear",
+    "B:clear",
+    "C:clear",
+    "D:clear"
+  ],
+  "worstCase": [
+    "A:clear",
+    "B:clear",
+    "C:clear",
+    "D:clear"
+  ],
+  "exhaustiveCoverage": {
+    "method": "exact_branch_and_bound_monotone_fracture",
+    "safeVectorCount": 60,
+    "exploredBranches": 1907,
+    "prunedBranches": 202,
+    "pivots": 1
+  },
+  "verifiedExact": true
+}
