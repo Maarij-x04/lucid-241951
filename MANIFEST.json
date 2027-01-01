@@ -78,13 +78,13 @@
     },
     {
       "path": "docs/LUCID_Exam_Report.html",
-      "bytes": 14967,
-      "sha256": "d5a45fdca591cd60cfce6721254cf7656f25908c9b03e1fb51c21471751d99e9"
+      "bytes": 17890,
+      "sha256": "3a9285822a4b2523eb06b836e8bd1a035e54b0d90f81b0b9eafa4a9865cdeb8d"
     },
     {
       "path": "docs/LUCID_Exam_Report.pdf",
-      "bytes": 240530,
-      "sha256": "38961580dbe196130756c3daa1c38ae480021e4a3d78b3b8b2a8ca96289bb0d8"
+      "bytes": 280141,
+      "sha256": "09b492f9befde1df1a01ffda6533d32d930b65418fb8fac5dd264c3597a66268"
     },
     {
       "path": "docs/OPERATING_GUIDE.md",
@@ -263,8 +263,8 @@
     },
     {
       "path": "scripts/build-report.cjs",
-      "bytes": 18286,
-      "sha256": "b8dd632513ca4d56893f7ce54fe229a9ecb0556f76b4876057051481ce82feb1"
+      "bytes": 21364,
+      "sha256": "4aaa1c5e6bceae9840480b6bcfe5de8406cf704e2ef04e0a084e073536c04a0e"
     },
     {
       "path": "scripts/checker.cjs",
